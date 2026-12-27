@@ -373,3 +373,25 @@
     margin-right: var(--mb-22);
   }
 }
+
+/* Keep tall section content from overflowing into the next section on desktop */
+@media screen and (min-width: 1280px) {
+  .skills,
+  .portfolio {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .skills {
+    padding-bottom: 5rem;
+  }
+
+  .portfolio {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  .portfolio_container {
+    width: min(100%, 1500px);
+  }
+}
