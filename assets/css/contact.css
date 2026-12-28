@@ -1,6 +1,45 @@
 /* ============ CONTACT =============== */
+  .contact {
+    min-height: auto;
+    width: 100%;
+    max-width: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
   .contact_container {
+    display: block;
+    margin-top: 1rem;
     row-gap: 3rem;
+    width: min(calc(100% - 3rem), 1500px);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .contact_container > div:first-child,
+  .contact_form {
+    display: none;
+  }
+  
+  .contact_cta {
+    max-width: 760px;
+    margin-inline: auto;
+    padding: clamp(2rem, 5vw, 4rem);
+    border: 1px solid var(--scroll-bar-color);
+    border-radius: 1.25rem;
+    background: var(--container-color);
+    text-align: center;
+    width: min(calc(100% - 3rem), 760px);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .contact_cta p {
+    margin-bottom: 1.5rem;
+    color: var(--title-color);
+    font-size: clamp(1.25rem, 3vw, 2rem);
+    font-weight: var(--font-medium);
+    line-height: 1.35;
   }
   
   .contact_information {
@@ -46,3 +85,34 @@
     padding: .25rem .5rem .5rem 0;
   }
   
+  .contact_container,
+  .contact_cta {
+    transform: none !important;
+  }
+  
+  @media screen and (min-width: 768px) {
+    .contact {
+      width: 100% !important;
+      max-width: none !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+
+    .contact_container {
+      width: min(calc(100% - 3rem), 1500px) !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+
+    .contact_cta {
+      width: min(calc(100% - 3rem), 760px) !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+
+    .contact .section_title,
+    .contact .section_subtitle {
+      width: 100%;
+      text-align: center;
+    }
+  }

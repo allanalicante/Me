@@ -183,168 +183,83 @@
   .footer_copy {
     margin-top: 4.5rem;
   }
+
+  .home {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .overview {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
 }
 
 /* For large devices - laptop/desktop computer */
 @media screen and (min-width: 1280px) {
-  .home_container,
-  .about,
-  .skills,
-  .services,
+  .home,
+  .overview,
   .portfolio,
   .contact {
-    height: 100vh;
-    margin-left: var(--mb-4);
-    margin-right: var(--mb-4);
-  }
-
-  /* .home_social {
-    transform: translateX(-2rem);
-  } */
-  .home_social-icon {
-    font-size: 2rem;
-  }
-  .home_content {
-    padding-top: 2rem;
-  }
-  .home_description {
-    font-size: 1.5rem;
-  }
-  .about_container {
-    margin-top: 8rem;
-  }
-  .about_description {
-    font-size: 1.5rem;
-  }
-  .about_info-title {
-    font-size: 1.5rem;
-  }
-  .about_info-name {
-    font-size: 1.3rem;
-  }
-  .about_img {
-    width: 500px;
-    border-radius: 0.5rem;
-  }
-
-  /* .skills .section_title {
-    margin-bottom: 4rem;
-  } */
-
-  .skills_container {
+    width: 100%;
     height: auto;
+    min-height: 0;
+    margin-left: auto;
+    margin-right: auto;
+    transform: none;
   }
 
-  .skills_title {
-    font-size: 1.5rem;
-    margin-top: 1.5rem;
-    margin-bottom: 1.5rem;
+  .home {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
   }
 
-  .skills_name {
-    font-size: 1rem;
-    margin-bottom: 0.5rem;
+  .overview {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
   }
 
-  .skills_level {
-    font-size: 1.1rem;
+  .portfolio {
+    min-height: 0;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
   }
 
-  .skills_group {
-    row-gap: 4rem;
+  .contact {
+    min-height: 0;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
   }
 
-  .skills .bxs-badge-check {
-    font-size: 2rem;
-    color: var(--first-color);
+  .home_container,
+  .overview_header,
+  .overview_container,
+  .portfolio_container,
+  .contact_container,
+  .contact_cta {
+    margin-left: auto;
+    margin-right: auto;
   }
 
-  .services_container {
-    grid-template-columns: repeat(3, 238px);
+  .home_container {
+    width: min(calc(100% - 3rem), 1500px);
   }
 
-  .services_content {
-    height: 450px;
+  .overview_header,
+  .overview_container {
+    width: min(calc(100% - 3rem), 1500px);
   }
 
-  .portfolio .section_subtitle {
-    margin-bottom: 4rem;
-  }
-  .portfolio_content {
-    height: 500px;
-    column-gap: 5rem;
-  }
-  .portfolio_img {
-    height: auto;
-    width: 420px;
-  }
-  .portfolio_title {
-    font-size: 2.3rem;
-    margin-bottom: 1.5rem;
-  }
-  .portfolio_description {
-    font-size: 1.5rem;
-    margin-bottom: 1rem;
-  }
-  .tools_used {
-    font-size: 1.5rem;
-    margin-bottom: 1rem;
-  }
-
-  .swiper-portfolio-icon {
-    font-size: 3.5rem;
-  }
-  .swiper-button-prev {
-    left: -3.5rem;
-  }
-  .swiper-button-next {
-    right: -3.5rem;
-  }
-  .swiper-container-horizontal > .swiper-pagination-bullet {
-    bottom: -4.5rem;
-  }
-
-  .contact_label {
-    font-size: 1.1rem;
-  }
-
-  .contact_input {
-    font-size: 1.3rem;
-  }
-
-  .contact .section_subtitle {
-    margin-bottom: 9rem;
+  .portfolio_container {
+    width: min(calc(100% - 3rem), 1200px);
   }
 
   .contact_container {
-    height: 400px;
-  }
-  .contact_form {
-    width: max-content;
-  }
-  .contact_inputs {
-    grid-template-columns: repeat(2, 1fr);
-    height: 100px;
+    width: min(calc(100% - 3rem), 1500px);
   }
 
-  .footer_container {
-    margin: 0 4rem 0 4rem;
-  }
-
-  .footer_links {
-    justify-content: space-between;
-  }
-
-  .footer a {
-    font-size: 1.5rem;
-  }
-
-  .footer_social-icon {
-    font-size: 3rem;
-  }
-
-  .footer_copy {
-    font-size: 1.2rem;
+  .contact_cta {
+    width: min(calc(100% - 3rem), 760px);
   }
 }
 
@@ -358,6 +273,12 @@
     height: 100vh;
     margin-left: var(--mb-10);
     margin-right: var(--mb-10);
+  }
+
+  .overview,
+  .contact {
+    height: auto;
+    min-height: auto;
   }
 }
 
@@ -393,5 +314,160 @@
 
   .portfolio_container {
     width: min(100%, 1500px);
+  }
+}
+
+/* Redesigned section layout: flexible height and true viewport centering */
+@media screen and (min-width: 1280px) {
+  .home,
+  .overview,
+  .portfolio,
+  .contact {
+    height: auto;
+    min-height: 0;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home_container {
+    width: min(calc(100% - 3rem), 1500px);
+    height: auto;
+    min-height: 0;
+  }
+
+  .overview,
+  .portfolio,
+  .contact {
+    width: 100%;
+  }
+
+  .overview_header,
+  .overview_container,
+  .portfolio_container,
+  .contact_cta {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .portfolio_container {
+    width: calc(100% - 3rem);
+    max-width: 1200px;
+  }
+
+  .portfolio {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  .contact {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  .home_container {
+    width: min(calc(100% - 3rem), 1500px);
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .overview,
+  .portfolio,
+  .contact {
+    transform: none !important;
+  }
+
+  .portfolio_container {
+    width: calc(100% - 3rem);
+    max-width: 1200px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+
+/* Responsive page-width shell */
+@media screen and (max-width: 767px) {
+  .main,
+  .header,
+  .footer {
+    width: 100%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .overview,
+  .portfolio,
+  .contact {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    transform: none;
+  }
+
+  .overview_container,
+  .portfolio_container,
+  .contact_container,
+  .contact_cta {
+    width: calc(100% - 2rem);
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1279px) {
+  .main,
+  .header,
+  .footer {
+    width: 100%;
+    max-width: 990px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .header {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  .main,
+  .header,
+  .footer {
+    width: 100%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .header {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+
+  .main {
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.04);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .home,
+  .overview,
+  .portfolio,
+  .contact {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .overview,
+  .portfolio,
+  .contact {
+    transform: none !important;
   }
 }
