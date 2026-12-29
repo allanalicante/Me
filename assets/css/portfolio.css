@@ -37,6 +37,10 @@
     border-radius: 0;
 }
 
+.portfolio_content .portfolio_img--pump {
+    object-position: top;
+}
+
 .portfolio_data {
     padding: 1.5rem;
 }
